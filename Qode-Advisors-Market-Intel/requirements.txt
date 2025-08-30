@@ -1,0 +1,7 @@
+snscrape
+pandas
+pyarrow
+fastparquet
+beautifulsoup4
+lxml
+loguru
